@@ -1,0 +1,7 @@
+﻿downloads/
+exports/
+*.db
+*.pdf
+.env
+__pycache__/
+*.pyc
